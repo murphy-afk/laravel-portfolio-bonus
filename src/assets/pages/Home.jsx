@@ -1,6 +1,6 @@
-import axios from "axios"
-import { useState, useEffect } from "react"
-import ProjectCard from "../components/ProjectCard"
+import axios from 'axios'
+import { useState, useEffect } from 'react'
+import ProjectCard from '../components/ProjectCard'
 
 export default function Home() {
   const [projects, setProjects] = useState([])
